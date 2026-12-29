@@ -1,0 +1,375 @@
+/* Navbar */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 40px;
+    background-color: #ffffff;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: 700;
+    color: #2563eb;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #4b5563;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.nav-links a:hover {
+    color: #2563eb;
+}
+
+.dashboard {
+    padding: 35px 40px;
+}
+
+.dashboard h1 {
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.dashboard-subtitle {
+    color: #6b7280;
+    margin-bottom: 25px;
+}
+
+.summary-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.summary-card {
+    background: white;
+    padding: 25px;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+}
+
+.summary-card h3 {
+    color: #6b7280;
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+.summary-card p {
+    font-size: 30px;
+    font-weight: 700;
+    color: #2563eb;
+}
+.activity-section {
+    margin-top: 40px;
+}
+
+.activity-section h2 {
+    margin-bottom: 20px;
+}
+
+.activity-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.activity-card {
+    background: white;
+    padding: 22px;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+}
+
+.activity-card h3 {
+    margin-bottom: 10px;
+}
+
+.activity-card p {
+    color: #6b7280;
+    margin-bottom: 15px;
+}
+
+.activity-card span {
+    color: #2563eb;
+    font-weight: 600;
+}
+
+.add-activity-section {
+    margin-top: 35px;
+    padding: 25px;
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+}
+
+.add-activity-section h2 {
+    margin-bottom: 20px;
+}
+
+.add-activity-section form {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+}
+
+.add-activity-section input {
+    padding: 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.add-activity-section button {
+    padding: 12px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.success-message {
+    color: green;
+    margin-top: 15px;
+}
+
+.error-message {
+    color: red;
+    margin-top: 15px;
+}
+.activity-card button {
+    display: block;
+    margin-top: 15px;
+    padding: 9px 16px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.activity-card form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.activity-card input {
+    padding: 10px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+}
+.learner-section {
+    margin-top: 40px;
+    padding: 25px;
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+}
+
+.learner-section h2 {
+    margin-bottom: 20px;
+}
+
+.learner-section > select {
+    display: block;
+    margin-top: 10px;
+    margin-bottom: 25px;
+    padding: 12px;
+    min-width: 220px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+}
+
+.learner-assignment-list {
+    display: grid;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.learner-assignment-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+}
+
+.learner-assignment-card p {
+    color: #6b7280;
+    margin: 8px 0;
+}
+
+.learner-assignment-card span {
+    color: #2563eb;
+    font-size: 14px;
+}
+
+.status-control {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.status-control select {
+    padding: 10px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+}
+
+@media (max-width: 650px) {
+    .learner-assignment-card {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .status-control {
+        width: 100%;
+    }
+
+    .status-control select {
+        width: 100%;
+    }
+}
+.assign-activity-form {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+    margin: 25px 0;
+    padding: 20px;
+    background: #f8fafc;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+}
+
+.assign-activity-form h3 {
+    width: 100%;
+}
+
+.assign-activity-form select {
+    padding: 11px;
+    min-width: 220px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+}
+
+.assign-activity-form button {
+    padding: 11px 18px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.assign-activity-form button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+/* Dashboard responsive layout */
+
+.dashboard {
+    width: 100%;
+    max-width: 1400px;
+    margin: auto;
+    padding: 35px 40px;
+}
+
+/* Tablet */
+
+@media (max-width: 900px) {
+
+    .dashboard {
+        padding: 25px 20px;
+    }
+
+    .summary-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .add-activity-section form {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .activity-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 18px;
+        padding: 18px;
+    }
+
+    .nav-links {
+        gap: 18px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .dashboard {
+        padding: 22px 15px;
+    }
+
+    .dashboard h1 {
+        font-size: 24px;
+    }
+
+    .summary-container {
+        grid-template-columns: 1fr;
+    }
+
+    .activity-list {
+        grid-template-columns: 1fr;
+    }
+
+    .add-activity-section form {
+        grid-template-columns: 1fr;
+    }
+
+    .add-activity-section input,
+    .add-activity-section button {
+        width: 100%;
+    }
+
+    .assign-activity-form {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .assign-activity-form select,
+    .assign-activity-form button {
+        width: 100%;
+    }
+
+    .learner-section {
+        padding: 18px;
+    }
+
+    .learner-assignment-card {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .status-control select {
+        width: 100%;
+    }
+}
