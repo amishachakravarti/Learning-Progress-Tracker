@@ -19,7 +19,7 @@ const [selectedActivityId, setSelectedActivityId] = useState("");
         const fetchLearners = async () => {
             try {
                 const response = await fetch(
-                    "http://localhost:5000/api/v1/learners"
+                    "https://learning-progress-tracker-dbe1.vercel.app/api/v1/learners"
                 );
 
                 if (!response.ok) {
@@ -58,7 +58,7 @@ const [selectedActivityId, setSelectedActivityId] = useState("");
                 setError("");
 
                 const response = await fetch(
-                    `http://localhost:5000/api/v1/learners/${selectedLearnerId}/assignments`
+                    `https://learning-progress-tracker-dbe1.vercel.app/api/v1/learners/${selectedLearnerId}/assignments`
                 );
 
                 if (!response.ok) {
@@ -82,7 +82,7 @@ const [selectedActivityId, setSelectedActivityId] = useState("");
     const fetchActivities = async () => {
         try {
             const response = await fetch(
-                "http://localhost:5000/api/v1/activities"
+                "https://learning-progress-tracker-dbe1.vercel.app/api/v1/activities"
             );
 
             if (!response.ok) {
@@ -115,7 +115,7 @@ const [selectedActivityId, setSelectedActivityId] = useState("");
             setMessage("");
 
             const response = await fetch(
-                `http://localhost:5000/api/v1/assignments/${assignmentId}/status`,
+                `https://learning-progress-tracker-dbe1.vercel.app/api/v1/assignments/${assignmentId}/status`,
                 {
                     method: "PATCH",
                     headers: {
@@ -163,7 +163,7 @@ const [selectedActivityId, setSelectedActivityId] = useState("");
         setMessage("");
 
         const response = await fetch(
-            "http://localhost:5000/api/v1/assignments",
+            "https://learning-progress-tracker-dbe1.vercel.app/api/v1/assignments",
             {
                 method: "POST",
                 headers: {
@@ -184,7 +184,7 @@ const [selectedActivityId, setSelectedActivityId] = useState("");
 
         // Refresh selected learner's assignments
         const assignmentsResponse = await fetch(
-            `http://localhost:5000/api/v1/learners/${selectedLearnerId}/assignments`
+            `https://learning-progress-tracker-dbe1.vercel.app/api/v1/learners/${selectedLearnerId}/assignments`
         );
 
         if (!assignmentsResponse.ok) {

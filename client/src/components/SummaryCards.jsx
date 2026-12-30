@@ -8,7 +8,7 @@ function SummaryCards() {
 
     useEffect(() => {
 
-        fetch("http://localhost:5000/api/v1/cohort-summary")
+        fetch("https://learning-progress-tracker-dbe1.vercel.app/api/v1/cohort-summary")
             .then((response) => {
                 if (!response.ok) {
                     throw new Error("Failed to fetch summary");
