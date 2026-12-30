@@ -17,7 +17,9 @@ const db = mysql.createPool({
     connectionLimit: 10,
     queueLimit: 0,
 
-    allowPublicKeyRetrieval: true
+    ssl: {
+        minVersion: "TLSv1.2"
+    }
 });
 
 module.exports = db;
